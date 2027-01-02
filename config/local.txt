@@ -1,12 +1,12 @@
 # 这是本地源列表，一行一个源，格式为：频道名称,接口地址
 # 支持设置白名单：接口后添加$!
 
-# 广东体育保底源（2026-12-31 18:57 四重验证：PotPlayer裸连+无加密/302+真解码+音画同步，$! = 不测速、始终保留）
+# 广东体育保底源（2027-01-02 19:13 四重验证：PotPlayer裸连+无加密/302+真解码+音画同步，$! = 不测速、始终保留）
+广东体育,http://mg.hmysapp.cn:177/gdtv.php?id=47$!
 广东体育,http://167.88.62.43:64013/0.ts$!
-广东体育,http://120.198.86.251:9901/tsfile/live/1011_1.m3u8?key=txiptv&playlive=1&authid=0$!
-广东体育,http://218.13.138.139:59901/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0$!
-广东体育,http://218.13.170.98:9901/tsfile/live/0019_1.m3u8?key=txiptv&playlive=1&authid=0$!
-广东体育,http://14.157.24.38:2345/rtp/239.77.0.112:5146$!
-广东体育,http://lsa.familyds.com:8188/udp/239.77.0.112:5146$!
+广东体育,http://tv.8610000.cn:555/gdtv/gdtv.php?id=47$!
 广东体育,http://61.143.43.2:9901/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0$!
+广东体育,http://120.198.86.251:9901/tsfile/live/1011_1.m3u8?key=txiptv&playlive=1&authid=0$!
+广东体育,http://218.13.170.98:9901/tsfile/live/0019_1.m3u8$!
+广东体育,http://net.manyee.net:18888/rtp/239.77.0.112:5146$!
 广东体育,http://lbyjlt.vv5678.cn:8880/udp/239.77.0.112:5146$!
